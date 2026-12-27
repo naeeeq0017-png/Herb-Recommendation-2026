@@ -1,0 +1,7 @@
+numpy==2.5.4
+scipy==1.18.1
+torch==2.5.1
+lightgbm==4.7.0
+# Optional (only needed when recomputing local Qwen2.5-1.5B-Instruct features via rebuild_text.py):
+# transformers==4.51.3
+
